@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+            background: beige;
+        }
+
+        nav {
+            background: blue;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        section {
+            background: white;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 5px;
+        }
+
+        input {
+            padding: 8px;
+            width: 200px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        button {
+            background: #004080;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+        }
+
+        .feedback {
+            background: #e6f4ea;
+            color: #137333;
+            padding: 10px;
+            margin-top: 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <nav>
+        <a href="#notices">Notices</a>
+        <a href="#query">Ask Query</a>
+    </nav>
+
+    <div class="feedback">Portal Status: Admissions and Exam Forms are Open!</div>
+
+
+    <section id="notices">
+        <h2>Student Notices</h2>
+        <p>Semester exams start from 15th May.</p>
+        <button>View Timetable</button>
+    </section>
+
+
+    <section id="query">
+        <h2>Submit a Query</h2>
+        <form>
+            <input type="text" placeholder="Student Name">
+            <input type="text" placeholder="Your Message">
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+            background: beige;
+            color: black;
+        }
+
+        header,
+        main,
+        footer {
+            margin-bottom: 15px;
+        }
+
+        nav {
+            background: #004080;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        section {
+            background: white;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 5px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        input {
+            padding: 8px;
+            width: 220px;
+            margin-top: 4px;
+        }
+
+        button {
+            background: blue;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            margin-top: 12px;
+        }
+
+        .feedback {
+            background:beige;
+            color: green;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        a:focus,
+        input:focus,
+        button:focus {
+            outline: 3px solid yellow;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="image1.jpg" alt="Chitkara University Logo" width="50">
+        <h1>Student Portal</h1>
+        <nav aria-label="Main Navigation">
+            <a href="#notices">Notices</a>
+            <a href="#query">Ask Query</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="feedback">Portal Status: Exam Forms are Open!</div>
+
+        <section id="notices">
+            <h2>Student Notices</h2>
+            <p>Semester exams start from 15th May.</p>
+            <button type="button">View Timetable</button>
+        </section>
+
+        <section id="query">
+            <h2>Submit a Query</h2>
+            <form>
+                <label for="sname">Student Name:</label>
+                <input type="text" id="sname" required>
+
+                <label for="smsg">Your Message:</label>
+                <input type="text" id="smsg" required>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University</p>
+    </footer>
+
+</body>
+
+</html>
