@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Menu</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial;
+      background-color: beige;
+      margin: 20px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .menu-container {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+    }
+
+    .item {
+      background-color: beige;
+      border: 1px solid beige;
+      padding: 15px;
+      flex: 1 1 220px;
+      max-width: 280px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    button {
+      background-color: brown;
+      color: white;
+      border: none;
+      padding: 8px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Cafe Food Menu</h1>
+
+  <div class="menu-container">
+    <div class="item">
+      <h3>Veg Burger</h3>
+      <p>Crispy patty with fresh veggies and cheese.</p>
+      <p><strong>₹99</strong></p>
+      <button>Order Now</button>
+    </div>
+
+    <div class="item">
+      <h3>Margherita Pizza</h3>
+      <p>Classic cheese pizza with basil.</p>
+      <p><strong>₹199</strong></p>
+      <button>Order Now</button>
+    </div>
+
+    <div class="item">
+      <h3>Cold Coffee</h3>
+      <p>Chilled creamy coffee with ice cream.</p>
+      <p><strong>₹120</strong></p>
+      <button>Order Now</button>
+    </div>
+  </div>
+
+</body>
+</html>

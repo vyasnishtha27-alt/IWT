@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily News Portal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial;
+      margin: 0;
+      font-size: 1rem;
+      background-color: beige;
+    }
+
+    header {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 3vh 2vw;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      margin: 0;
+    }
+
+    .container {
+      width: 92%;
+      margin: 2vh auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .news-card {
+      background-color: white;
+      padding: 1.2rem;
+      border: 1px solid #dddddd;
+      width: 100%;
+    }
+
+    .news-card h2 {
+      font-size: 1.3rem;
+      margin-top: 0;
+    }
+
+    @media (min-width: 600px) {
+      .container {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .news-card {
+        width: 48%;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .container {
+        width: 85%;
+      }
+
+      .news-card {
+        width: 31%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Daily News Portal</h1>
+  </header>
+
+  <main class="container">
+    <article class="news-card">
+      <h2>Tech Update</h2>
+      <p>New AI tools are helping students learn web development faster.</p>
+    </article>
+
+    <article class="news-card">
+      <h2>Sports News</h2>
+      <p>National cricket team prepares for the upcoming international series.</p>
+    </article>
+
+    <article class="news-card">
+      <h2>Education</h2>
+      <p>Universities announce new online skill-based degree programs.</p>
+    </article>
+  </main>
+
+</body>
+</html>

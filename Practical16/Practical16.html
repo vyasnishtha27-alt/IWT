@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Notice Board</title>
+  <style>
+    body {
+      font-family: Arial;
+      background-color: beige;
+      margin: 20px;
+    }
+
+    li {
+      background-color: white;
+      padding: 10px;
+      margin-bottom: 8px;
+      border: 1px solid beige;
+    }
+
+    li:first-child {
+      font-weight: bold;
+    }
+
+    li:first-child::after {
+      content: " [NEW]";
+      color: red;
+    }
+
+    a {
+      color: blue;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    a::after {
+      content: "-->";
+    }
+
+    input {
+      padding: 8px;
+      margin-top: 10px;
+    }
+
+    input:focus {
+      background-color: beige;
+      outline: 2px solid blue;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>College Notice Board</h1>
+
+  <ul>
+    <li>Exam timetable has been released</li>
+    <li>Library will remain closed on Sunday</li>
+    <li>Annual sports meet registrations open</li>
+  </ul>
+
+  <p><a href="#portal">Visit Student Portal</a></p>
+
+  <input type="text" placeholder="Search notices...">
+
+</body>
+</html>
