@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chitkara University Student Portal and Tech Fest Mini Project">
+    <title>Chitkara University - Student &amp; Event Portal</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style24.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">Chitkara Portal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#register">Register</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-white text-center py-5" id="home">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Chitkara University Student Portal</h1>
+            <p class="lead mb-4">Explore Semester Courses, Campus Events, and Student Services</p>
+            <a href="#register" class="btn btn-light btn-lg fw-semibold">Register for Tech Fest</a>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <section class="mb-5" id="courses">
+            <h2 class="text-center mb-4">Academic Courses</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="h5 card-title text-primary">Internet &amp; Web Technologies</h3>
+                            <p class="card-text">Learn HTML5, CSS3, Bootstrap responsive design, and web deployment.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#register" class="btn btn-outline-primary w-100">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="h5 card-title text-primary">Data Structures</h3>
+                            <p class="card-text">Master arrays, linked lists, trees, graphs, and algorithm analysis.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#register" class="btn btn-outline-primary w-100">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="h5 card-title text-primary">Database Systems</h3>
+                            <p class="card-text">Design relational databases, write SQL queries, and manage transactions.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#register" class="btn btn-outline-primary w-100">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5" id="events">
+            <h2 class="text-center mb-4">Upcoming Campus Events</h2>
+            <div class="row align-items-center bg-white p-4 rounded border shadow-sm">
+                <div class="col-12 col-md-6 mb-3 mb-md-0">
+                    <img src="https://placehold.co" class="img-fluid rounded" alt="Chitkara Tech Fest 2026 Banner" width="600" height="350" loading="lazy">
+                </div>
+                <div class="col-12 col-md-6">
+                    <h3 class="h4">Annual Tech Fest &amp; Hackathon</h3>
+                    <p>Join coding competitions, robotics workshops, and project exhibitions hosted on campus.</p>
+                    <ul>
+                        <li><strong>Date:</strong> December 20, 2026</li>
+                        <li><strong>Venue:</strong> Main Auditorium, Rajpura Campus</li>
+                    </ul>
+                    <a href="#register" class="btn btn-primary">Book Your Seat</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="register">
+            <h2 class="text-center mb-4">Student Event Registration</h2>
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8 col-lg-6">
+                    <div class="card shadow-sm">
+                        <div class="card-body p-4">
+                            <form action="#home" method="get">
+                                <div class="mb-3">
+                                    <label for="fullName" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="rollNo" class="form-label">Roll Number</label>
+                                    <input type="text" class="form-control" id="rollNo" placeholder="Enter your university roll number" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="eventSelect" class="form-label">Select Event</label>
+                                    <select class="form-select" id="eventSelect">
+                                        <option value="hackathon">24-Hour Hackathon</option>
+                                        <option value="webdesign">Web Design Challenge</option>
+                                        <option value="robotics">Robotics Workshop</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="btn btn-success w-100">Submit Registration</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Chitkara University | Developed &amp; Deployed on GitHub Pages</p>
+        </div>
+    </footer>
+
+    <script src="https://jsdelivr.net" defer></script>
+</body>
+</html>
